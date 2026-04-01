@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#414A37</color>
+    <color name="colorPrimaryDark">#414A37</color>
+    <color name="colorAccent">#DBC2A6</color>
+
+    <color name="olive_green">#414A37</color>
+    <color name="tan_brown">#99744A</color>
+    <color name="beige">#DBC2A6</color>
+</resources>
